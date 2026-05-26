@@ -1,9 +1,9 @@
-require 'fog_spec_helper'
+require 'spec_helper'
 require 'cloud_controller/blobstore/storage_cli/storage_cli_client'
 
 module CloudController
   module Blobstore
-    RSpec.describe StorageCliClient, :fog_isolation do
+    RSpec.describe StorageCliClient do
       describe 'client init' do
         # DEPRECATED: Legacy fog provider tests - remove after migration window
         # START LEGACY FOG SUPPORT TESTS
