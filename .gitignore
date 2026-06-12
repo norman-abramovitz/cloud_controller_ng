@@ -27,6 +27,10 @@ test.err
 test.out
 !/.devcontainer/**/*
 
+# Nix build artifacts
+result
+result-*
+
 # Dev environment overrides
 .envrc.local
 
