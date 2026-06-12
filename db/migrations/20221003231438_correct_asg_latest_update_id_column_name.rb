@@ -1,7 +1,8 @@
 Sequel.migration do
-  change do
-    alter_table :asg_timestamps do
-      rename_column :'{:name=>:id}', :id
-    end
+  # No-op: the create migration (20220601183937) now correctly uses `primary_key :id`
+  up do
+  end
+
+  down do
   end
 end
